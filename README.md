@@ -4,17 +4,26 @@ An AI-powered financial education chatbot built using **Streamlit** and **Google
 
 ---
 
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+**Hugging Face Space:**
+https://huggingface.co/spaces/Jidnyasa11/financial-advisor-ai
+
+---
+
 ## 🚀 Features
 
-* 🤖 AI-powered financial guidance using Google Gemini
+* AI-powered financial guidance using Google Gemini
 * 🇮🇳 India-focused financial examples and recommendations
-* 📊 Interactive chat interface built with Streamlit
-* 💬 Conversation history tracking
-* 📥 Download chat history as a text file
-* 🧹 Clear conversation functionality
-* 💡 Suggested financial questions for quick interaction
-* 🕒 Message timestamps
-* 📱 Responsive and user-friendly interface
+* Interactive chat interface built with Streamlit
+* Conversation history tracking
+* Download chat history as a text file
+* Clear conversation functionality
+* Suggested financial questions for quick interaction
+* Message timestamps
+* Responsive and user-friendly interface
 
 ---
 
