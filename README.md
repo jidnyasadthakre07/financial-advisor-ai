@@ -167,7 +167,7 @@ It does not provide personalized financial advice, investment recommendations, t
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Jidnysa Thakre
 
 Developed as a Generative AI project using:
 
