@@ -174,5 +174,3 @@ Developed as a Generative AI project using:
 * Python
 * Streamlit
 * Google Gemini API
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
