@@ -77,7 +77,7 @@ financial-advisor-ai/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/financial-advisor-ai.git
+git clone https://github.com/jidnyasadthakre07/financial-advisor-ai.git
 cd financial-advisor-ai
 ```
 
